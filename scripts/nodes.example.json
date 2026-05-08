@@ -1,0 +1,12 @@
+[
+  {
+    "name": "示例节点A",
+    "proxy_name": "Node-A-Name-In-Clash",
+    "host": "1.2.3.4"
+  },
+  {
+    "name": "示例节点B",
+    "proxy_name": "Node-B-Name-In-Clash",
+    "host": "5.6.7.8"
+  }
+]

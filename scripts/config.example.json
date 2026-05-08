@@ -1,0 +1,7 @@
+{
+  "clash_api": "http://127.0.0.1:9090",
+  "proxy_group": "Proxy",
+  "token": "",
+  "listen_timeout": 5,
+  "phrase_time_limit": 6
+}
